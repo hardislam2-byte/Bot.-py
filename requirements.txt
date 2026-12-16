@@ -1,0 +1,7 @@
+Flask[async]
+requests
+aiohttp
+pycryptodome
+protobuf
+python-telegram-bot[job-queue]
+urllib3
